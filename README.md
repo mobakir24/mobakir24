@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohamed Bakir 👋
 
-<!--
-**mobakir24/mobakir24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Graduate (2026) from **Sivas Cumhuriyet University** (Sivas, Türkiye), focused on **Artificial Intelligence**, **Machine Learning**, and **Software Engineering**.
 
-Here are some ideas to get you started:
+- 🎓 B.Sc. in Computer Engineering — Sivas Cumhuriyet University (2022–2026)
+- 🏅 Certified: **AWS Educate Machine Learning Foundations**
+- 💼 LinkedIn: [linkedin.com/in/mohamed-mbakir](https://www.linkedin.com/in/mohamed-mbakir/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** Python, C++, Java, SQL
+- **Frameworks & Libraries:** Django, React.js
+- **Databases:** PostgreSQL
+- **Tools:** Git, GitHub
+- **Focus Areas:** Artificial Intelligence, Machine Learning, Backend Development
+
+## Highlighted Projects
+- **Appointment Booking API** — TypeScript API project
+- **Clothing Store E-commerce Platform** — SQL / PLpgSQL database-driven e-commerce store
+- **Hospital Management System** — Backend services & relational database design (Django, PostgreSQL)
